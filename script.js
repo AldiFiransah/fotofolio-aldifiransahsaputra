@@ -15,7 +15,7 @@ const profil = {
   email: "aldifiransahsaputra04@gmail.com",
 
   // Masukkan HANYA link URL gambar atau nama file lokal (tanpa tag <img>)
-  foto: "https://github.com/user-attachments/assets/4abe8e90-385b-4ac9-ae39-a17994a98de1",
+  foto: "foto.jpg",
 
   bio: "Saya seorang mahasiswa Universitas Lampung angkatan 2025 jurusan Ilmu Komputer. Saya masih belum memiliki prestasi, namun saya memiliki proyek yang bisa dicoba semua orang.",
 
