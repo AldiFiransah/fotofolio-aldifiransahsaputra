@@ -1,9 +1,3 @@
-/* =====================================================================
- * PANDUAN EDIT DATA PORTOFOLIO
- * Kamu cukup mengedit objek `profil` di bawah ini untuk mengubah isi web.
- * Tidak perlu mengedit index.html maupun style.css.
- * ===================================================================== */
-
 const profil = {
   /* ===== BAGIAN 1: UBAH BIODATA & FOTO PROFIL ===== */
   nama: "Aldi Firansah Saputra",
@@ -16,9 +10,9 @@ const profil = {
 
   // Ganti nama file foto profil di sini (taruh filenya di folder yang sama dengan index.html).
   // Contoh: "foto.jpg" atau "img/profil.png". Kosongkan ("") jika ingin pakai siluet bawaan.
-  foto: "foto.jpg",
+  foto: "<img width="872" height="1160" alt="8c591a04-b203-491a-9bf6-748192e8e089" src="https://github.com/user-attachments/assets/4abe8e90-385b-4ac9-ae39-a17994a98de1" />",
 
-  bio: "Mahasiswa dari Lampung yang gemar mengeksplorasi dunia desain, pemrograman, dan pembuatan konten digital.",
+  bio: "saya seorang mahasiswa universitas lampung, saya angkatan 2025 dengan jurusan ilmu komputer saya masih belum memiliki prestasi namun saya memiliki projek yang bisa di coba semua orang",
 
   minat: ["Desain", "Programming", "Konten Kreator", "Belajar hal baru"],
 
@@ -65,7 +59,7 @@ const profil = {
         "Deploy otomatis ke GitHub Pages"
       ],
       teknologi: ["HTML5", "CSS3", "JavaScript", "GitHub Pages"],
-      gambar: "img/preview-aboutme.jpg",
+      gambar: "<img width="872" height="1160" alt="8c591a04-b203-491a-9bf6-748192e8e089" src="https://github.com/user-attachments/assets/4abe8e90-385b-4ac9-ae39-a17994a98de1" />",
       fallback: "aboutme",
       demoUrl: "https://aldifiransah.github.io/aboutme/",
       repoUrl: "https://github.com/AldiFiransah/aboutme"
