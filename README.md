@@ -32,3 +32,5 @@ Seluruh data tersimpan di objek `profil` pada bagian atas **`script.js`**:
   - Nanti tinggal tambahkan objek `{ tahun, judul, keterangan }` ke dalam array `prestasi`.
 - **Sosial Media (`BAGIAN 5`):**
   - Ubah `handle` atau `url` di array `sosial`.
+
+  
